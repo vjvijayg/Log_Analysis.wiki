@@ -17,5 +17,13 @@ Building an informative summary from logs is a real task that comes up very ofte
 
 ![Sample output of the tool](https://github.com/vjvijayg/Log_Analysis/blob/master/Output.png)
 
+#### Software and tools used:
+1. Vagrant
+2. Virtual Box
+3. Git bash
+
+#### Skills gained:
+1. Sql
+2. Python Script
 
 
